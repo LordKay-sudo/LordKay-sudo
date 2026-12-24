@@ -11,7 +11,7 @@
 
 ---
 
-Full-stack engineer with **5+ years** shipping Spring Boot / Angular production systems, plus public work in **graph-grounded AI**, biomedical knowledge tooling, and upstream OSS (Embabel DICE, Spring Data JPA).
+Full-stack engineer with **about six years** shipping Spring Boot / Angular production systems, plus public work in **graph-grounded AI**, biomedical knowledge tooling, and upstream OSS (Angular, Spring Boot, Embabel).
 
 Harare, Zimbabwe · open to remote / relocation
 
@@ -51,6 +51,9 @@ flowchart LR
 
 ## Open source contributions
 
+- [**Angular**](https://github.com/angular/angular) — compiler-cli incremental rebuild crash with TypeScript 5.9 ([#69548](https://github.com/angular/angular/pull/69548))
+- [**Spring Boot**](https://github.com/spring-projects/spring-boot) — Micrometer registry lifecycle on shutdown ([#50886](https://github.com/spring-projects/spring-boot/pull/50886)); metrics test defaults ([#51142](https://github.com/spring-projects/spring-boot/pull/51142))
+- [**Embabel Agent**](https://github.com/embabel/embabel-agent) — streaming probe cache ([#1927](https://github.com/embabel/embabel-agent/pull/1927)); MCP Actuator health ([#1773](https://github.com/embabel/embabel-agent/pull/1773))
 - [**Embabel DICE**](https://github.com/embabel/dice) — knowledge-graph construction, provenance, chunk lifecycle ([#33](https://github.com/embabel/dice/pull/33), [#51](https://github.com/embabel/dice/issues/51))
 - [**Spring Data JPA**](https://github.com/spring-projects/spring-data-jpa) — AOT repository generation ([#4290](https://github.com/spring-projects/spring-data-jpa/issues/4290)); EntityGraph repro ([#4284](https://github.com/spring-projects/spring-data-jpa/issues/4284))
 
