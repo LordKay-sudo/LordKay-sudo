@@ -5,15 +5,22 @@
 </p>
 
 <p align="center">
-  <a href="https://portfolio.lordkay.com">Portfolio</a> ·
-  <a href="mailto:lkandiro@gmail.com">Email</a>
+  <a href="https://portfolio.lordkay.com"><img src="https://img.shields.io/badge/Portfolio-portfolio.lordkay.com-24292f?style=flat-square" alt="Portfolio" /></a>
+  <a href="mailto:lkandiro@gmail.com"><img src="https://img.shields.io/badge/Email-lkandiro%40gmail.com-24292f?style=flat-square" alt="Email" /></a>
+  <img src="https://img.shields.io/badge/Harare-Zimbabwe-24292f?style=flat-square" alt="Harare, Zimbabwe" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Java-24292f?style=flat-square&logo=openjdk&logoColor=white" alt="Java" />
+  <img src="https://img.shields.io/badge/Spring%20Boot-24292f?style=flat-square&logo=springboot&logoColor=white" alt="Spring Boot" />
+  <img src="https://img.shields.io/badge/Angular-24292f?style=flat-square&logo=angular&logoColor=white" alt="Angular" />
+  <img src="https://img.shields.io/badge/Python-24292f?style=flat-square&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/Neo4j-24292f?style=flat-square&logo=neo4j&logoColor=white" alt="Neo4j" />
 </p>
 
 ---
 
 Full-stack engineer with over six years building Spring Boot and Angular systems for production use. I also publish tools for knowledge graphs, paper search, and biomedical data, and I contribute fixes to Angular, Spring Boot, and Embabel.
-
-Harare, Zimbabwe
 
 ## Featured work
 
@@ -26,22 +33,12 @@ Harare, Zimbabwe
 | [embabel-mcp](https://github.com/LordKay-sudo/embabel-mcp) | MCP server so agents can call the same BioInsight Graph API the web app uses |
 | [portfolio](https://github.com/LordKay-sudo/portfolio) | Source for [portfolio.lordkay.com](https://portfolio.lordkay.com) |
 
-## Ecosystem
+## How the projects connect
 
-```mermaid
-flowchart LR
-  BI[BioInsight Graph]
-  KG[kg-rag-demo]
-  MCP[embabel-mcp]
-  GF[GapForge]
-  OH[OntoHarness]
-  PL[PeerLens]
-  BI --> KG
-  BI --> MCP
-  GF --> OH
-  GF --> MCP
-  OH --> BI
-```
+- [BioInsight Graph](https://github.com/LordKay-sudo/bioinsight-graph) is the main graph. [kg-rag-demo](https://github.com/LordKay-sudo/kg-rag-demo) adds cited document search, and [embabel-mcp](https://github.com/LordKay-sudo/embabel-mcp) exposes the same API to agents.
+- [GapForge](https://github.com/LordKay-sudo/gapforge) uses [OntoHarness](https://github.com/LordKay-sudo/ontoharness) to check proposed graph changes, and embabel-mcp for agent access.
+- OntoHarness can also sit in front of BioInsight Graph before a change is saved.
+- [PeerLens](https://github.com/LordKay-sudo/peerlens) is the paper-quality side of the same research tooling.
 
 ## Also building
 
